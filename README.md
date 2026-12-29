@@ -1,4 +1,4 @@
-# Harder Raids
+# Complete H3VR2 Overhaul
 
 ![The M4A1 with the new foregrip and the 60 round drum](picture.png)
 
@@ -16,7 +16,7 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 
 ## Raids and enemies
 
-- **Harder Raids.** Five difficulties, picked on the raid panel in the Hub: Easy, Normal, Hard, Brutal and Nightmare. Harder raids have more enemies with more health who hit harder, and they pay with more loot and XP. The guards on Normal are the same as in the game. The harder it gets, the less bare skin there is to shoot at. On Nightmare only armor piercing rifle rounds go through, or a sniper rifle to the head.
+- **Difficulty.** Five difficulties, picked on the raid panel in the Hub: Easy, Normal, Hard, Brutal and Nightmare. Harder raids have more enemies with more health who hit harder, and they pay with more loot and XP. The guards on Normal are the same as in the game. The harder it gets, the less bare skin there is to shoot at. On Nightmare only armor piercing rifle rounds go through, or a sniper rifle to the head.
 - **Armored Sosigs.** Some guards wear armor over the whole body.
 - **Bulwark.** Two bosses. Bulwark is in level 4: slow, in red armor, with guards. Longshot is in level 5 on Brutal and Nightmare: a lone sniper whose laser gives him away. Both leave a chip you do not have yet.
 - **Bright Lasers.** Enemies who see the laser on your gun know where you are.
