@@ -24,12 +24,12 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 
 ## Guns and ammo
 
-- **Real Grips.** Guns climb a lot more in full auto but do not shake around, and each better foregrip takes one more step off the recoil.
+- **Real Grips.** Guns climb a lot more in full auto but do not shake around, and each better foregrip takes one more step off the recoil. A pistol held in both hands kicks as in the game, in one hand a little more.
 - **Gun Balance.** The SCAR-H beats rifles with bigger magazines and the SCAR-L does more per shot. Bolt action sniper rifles and single-shot rifles kill any ordinary enemy with one hit in the head. Shotguns are as in the game.
 - **RK-1 and Drums.** A new foregrip, a 60 round drum for rifles that take STANAG magazines, and a 50 round drum for the SCAR-H. They are only found in level 5 on Brutal and Nightmare. The chip shop sells them once you have survived it there. The SCAR-L is tan and the SCAR-H black.
 - **Quick Load.** Bring loose rounds to a magazine and hold A (X on the left hand): they go in one after another.
-- **Ammo Stack 24.** Loose rounds stack by 24 instead of 8, shotgun shells by 10.
-- **Ammo Pouch.** The small dump pouch holds only ammo. Grip takes rounds from it on your rig, and the VendO fills it with one press.
+- **Ammo Stack 24.** Loose rounds stack by 24 instead of 8, shotgun shells by 10. When an ammo box holds more than fits in your hand, the rest falls down in whole stacks.
+- **Ammo Pouch.** A small black pouch that holds only ammo. On your rig, grip takes a stack from it, trigger a single round, and both together the pouch itself. Let go of an ammo box over it and the rounds go in. The VendO fills it with one press. The game's small dump pouch, for anything, is there too.
 - **Ammo Info.** Every round shows how much armor it goes through and how much damage it does, and every gun shows which suppressors work on it.
 
 ## Armor, chips and money
@@ -37,7 +37,7 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - **Better Armor.** Rigs and helmets are worth their price and unlock in time. A new Heavy Helmet (level 28) and a Heavy Plate Carrier (level 30).
 - **Smart Chips.** VendOs in raids only offer chips you do not have, and better ones the deeper you go. The Hub's VendO gets a shop where every missing chip can be bought. Guns that could only be found unlock by level.
 - **Prestige.** Reach level 35, leave the Bridge alive on Nightmare, and start over with permanent perks.
-- **Fair Loot.** Loadouts cost money, a new game starts with 600, coins are worth more, lasers are rare, and enemies carry less to sell.
+- **Fair Loot.** Loadouts cost money, a new game starts with 600, coins are worth more, lasers are rare, and enemies carry less to sell. Ammo boxes hold about as many rounds as real ones, around 60 of .22, 34 of 9 mm or 30 for an assault rifle. The harder the raid, the fewer boxes there are and the more of them are armor piercing. On Nightmare there is nothing else.
 - **Cheap Capacity** and **More Mustard.** Capacity upgrades cost 35 % less, and the recycler gives 15 % more mustard.
 
 ## Picture and speed
@@ -50,7 +50,7 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 
 - **Prestige starts your progress over.** That is what it is for, and it only happens when you confirm it. Before that it copies the whole save slot to a backup folder beside the saves.
 - Back up your saves before you try any set of mods this large.
-- Without the mods the game loads its saves normally. What was bought or unlocked with them stays as the game sees it: the new vest and helmet turn into the game's own ones.
+- Without the mods the game loads its saves normally. What was bought or unlocked with them stays as the game sees it: the new vest and helmet turn into the game's own ones, and an ammo pouch is a small dump pouch again, with all that is in it.
 
 ## Other mods
 
