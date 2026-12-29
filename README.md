@@ -10,7 +10,7 @@ Every part has its own page in the in-game settings and can be switched off ther
 
 - RETUBED 0.3.0 or newer, tested on game build v200609.
 - [TubeKit](https://github.com/TimBuckrue/TubeKit) 1.2.1 or newer. The mod browser installs it for you.
-- **For the new foregrip and drums: one switch.** On this mod's page **RK-1 and Drums** in the settings (the RETUBED tab of the wrist menu, MODS in TubeKit 1.2) switch on **Grip and drums in the game** and start the game again. Then they can be found and bought. It is the same as TubeKit's own switch **Mod Items in Hub and Facility**: TubeKit then keeps items of mods in files of its own beside the game's saves, and it leaves that choice to you. Until then the three items are in the sandbox, free, and cannot be bought by mistake.
+- **The new foregrip and drums are in the game from the second start.** So that they are not lost after a raid, the mod switches on **Mod Items in Hub and Facility** (`ModItemsInVault`) of TubeKit once, the first time it runs. TubeKit then keeps items of mods in files of its own beside the game's saves. TubeKit has this off until someone turns it on, so you should know about it. You can switch it off again on TubeKit's page, and the mod will not turn it back on. The three things are then only in the sandbox.
 
 Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X. If something does not work on yours, open an issue here.
 
