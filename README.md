@@ -59,6 +59,10 @@ These are done and tested, but not in the download yet:
 - **Sharp Scopes.** The mark in holographic and reflex sights is one clear red (or green), without the white and the grain in it and with hardly any glow around it.
 - **Better Graphics** is only about the picture. The switch for the Meatmas tree and its presents has a page of its own, called Hub.
 - **Ammo Pouch.** The small dump pouch for anything is a little rarer in raids and in the shop.
+- **Sharper in the distance.** Walls and floors keep their detail farther away, the haze in long halls is thinner, and the edges of guns a few steps away no longer crumble into white points. Better Graphics has a switch and a slider for it. Enemies see as far as before.
+- **RK-1.** The foregrip is a little weaker, though still the best one, and its chip costs less.
+
+**For the sharpest picture in a headset:** set the render scale on the RETUBED Graphics page to exactly 2.0x and anti-aliasing to Off. The picture is made smaller on its way to the headset, and only a whole number keeps every point sharp. In my measurements that had about 30 % more detail in the distance than 1.4x with 8x anti-aliasing, and took the graphics card less time. If 2.0x is too much for your card, 1.0x with 8x is better than anything in between.
 
 ## Other mods
 
