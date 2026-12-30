@@ -52,6 +52,14 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - Back up your saves before you try any set of mods this large.
 - Without the mods the game loads its saves normally. What was bought or unlocked with them stays as the game sees it: the new vest and helmet turn into the game's own ones, and an ammo pouch is a small dump pouch again, with all that is in it.
 
+## Coming in the next version
+
+These are done and tested, but not in the download yet:
+
+- **Sharp Scopes.** The mark in holographic and reflex sights is one clear red (or green), without the white and the grain in it and with hardly any glow around it.
+- **Better Graphics** is only about the picture. The switch for the Meatmas tree and its presents has a page of its own, called Hub.
+- **Ammo Pouch.** The small dump pouch for anything is a little rarer in raids and in the shop.
+
 ## Other mods
 
 These mods change loot, enemies, recoil and prices all over the game. Another mod that changes the same things can clash with them. Switch off the part here that does the same.
