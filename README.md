@@ -28,7 +28,7 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - **Gun Balance.** The SCAR-H beats rifles with bigger magazines and kicks a little less than in the game. The SCAR-L does more per shot. Bolt action sniper rifles and single-shot rifles kill any ordinary enemy with one hit in the head. Shotguns are as in the game.
 - **RK-1 and Drums.** A new foregrip, a 60 round drum for rifles that take STANAG magazines, and a 50 round drum for the SCAR-H. The three are only found in level 5 on Brutal and Nightmare. The chip shop sells them once you have survived it there. For 12 gauge shotguns there is an armor piercing slug, which works on Brutal and Nightmare too. The SCAR-L is tan and the SCAR-H black.
 - **Quick Load.** Bring loose rounds to a magazine and hold A (X on the left hand): they go in one after another.
-- **Ammo Stack 24.** Loose rounds stack by 24 for pistols, 20 for assault rifles, 16 for sniper rifles, the SCAR-H and shotguns. Every stack holds one kind of round only, and in bags and on your rig ammo always lies the same way. The Tippy terminals in raids drop loose rounds by the stack. When an ammo box holds more than fits in your hand, the rest falls down in whole stacks.
+- **Ammo Stack 24.** Loose rounds stack by 24 for pistols, 20 for assault rifles, 16 for sniper rifles, the SCAR-H and shotguns. Every stack holds one kind of round only, and in bags and on your rig ammo always lies the same way. The Tippy terminals in raids drop loose rounds by the stack and fill a whole magazine at once. When an ammo box holds more than fits in your hand, the rest falls down in whole stacks.
 - **Ammo Pouch.** A small black pouch that holds only ammo. On your rig, grip takes a stack from it. Press and let go of the trigger to open or close it: it floats in front of you with all that is in it and how many of each. Hold the trigger and press grip to take the pouch itself. A switch at the open pouch says whether grip takes the best ammo or the worst, and rounds of one kind come together by themselves. Let go of an ammo box over it and the rounds go in. The VendO fills it with one press. The game's small dump pouch, for anything, is there too. The Coin Box, a small tin, does the same for 40 coins. It unlocks at level 8, and now and then one lies in a raid.
 - **Ammo Info.** Every round shows how much armor it goes through and how much damage it does, and every gun shows which suppressors work on it.
 
@@ -45,12 +45,6 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - **Better Graphics.** The nearest lamps light the gun in your hand and the nearest enemies, enemies have a soft shadow under them, and guns have a finer surface. Walls and floors keep their detail farther away and the haze is thinner. It costs the graphics card well under a millisecond. Glow and reflections are there too, switched off at first.
 - **Sharp Scopes.** A much sharper picture in every scope. The mark in holographic and reflex sights is one clear color, without white or grain in it. With such a sight in your hand, B changes the mark and A the brightness.
 - **Smooth Raids.** The same game with less work for the processor.
-
-## Coming in the next version
-
-This is done and tested, but not in the download yet:
-
-- **Tippy terminals fill a whole magazine at once,** in the time one round took before, and for the same metal.
 
 ## Your save
 
