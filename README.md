@@ -46,6 +46,12 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - **Sharp Scopes.** A much sharper picture in every scope. The mark in holographic and reflex sights is one clear color, without white or grain in it. With such a sight in your hand, B changes the mark and A the brightness.
 - **Smooth Raids.** The same game with less work for the processor.
 
+## Coming in the next version
+
+This is done and tested, but not in the download yet:
+
+- **Tippy terminals fill a whole magazine at once,** in the time one round took before, and for the same metal.
+
 ## Your save
 
 - **Prestige starts your progress over.** That is what it is for, and it only happens when you confirm it. Before that it copies the whole save slot to a backup folder beside the saves.
