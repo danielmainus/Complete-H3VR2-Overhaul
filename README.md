@@ -14,6 +14,14 @@ Every part has its own page in the in-game settings and can be switched off ther
 
 Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X. If something does not work on yours, open an issue here.
 
+## Coming in the next version
+
+This is done and tested, but not in the download yet:
+
+- **HHS II, a holographic sight with a 3x magnifier behind it.** Look through the magnifier and the target and the lit ring are three times as large. There is no button for it: push the magnifier aside with your hand, and push it back when you need it. It clicks into place at both ends, and swinging the gun never moves it. It costs more to unlock and to make than the plain holographic sight and is harder to find, from Hard on.
+- **More coins on harder raids:** 20 % more money in coins on Hard, 40 % on Brutal and 60 % on Nightmare than on Normal.
+- **Lists roll faster with the stick,** in the VendO, in the spawner and on every other screen.
+
 ## Raids and enemies
 
 - **Difficulty.** Five difficulties, picked on the raid panel in the Hub: Easy, Normal, Hard, Brutal and Nightmare. Harder raids have more enemies with more health who hit harder, and they pay with more loot and XP. The next one opens when you survive Stilts on the one before, and Hard at level 8 too. The higher your level, the less XP the easier ones give. On Brutal and Nightmare enemies also react sooner, see farther and aim better, a few armored guards wait already in levels 1 and 2, and more of them carry automatic guns. The guards on Normal are the same as in the game. The harder it gets, the less bare skin there is to shoot at. On Nightmare only armor piercing rifle rounds go through, or a sniper rifle to the head. Enemies do not see you through desks, cabinets and other solid furniture.
