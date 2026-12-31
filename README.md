@@ -64,8 +64,9 @@ These are done and tested, but not in the download yet:
 - **Buttons on sights.** With a holographic or reflex sight in your hand, B (Y on the left controller) goes to its next mark and A (X) to the next brightness. Hold A and it goes up to the brightest by itself. On a gun only B does it, A takes the sight off there as in the game.
 - **Drums.** You slide them into the gun by hand all the way, like any other magazine. Only the last push, where the rounds meet the bolt, is lighter. They no longer jump in by themselves.
 - **SCAR-H.** It kicks about a tenth less.
+- **Suppressors and the brake.** The SF Muzzle Brake now takes the most off the recoil of all muzzle devices, more than half of the climb of an M4A1. It is dearer to unlock and only found from Hard on. Suppressors take a touch more than before, and the VendO shows how much.
 - **Nightmare.** Guards take a little less: with armor piercing rounds about 7 hits to the body or 4 to 5 to the head from the M4A1, and 3 to 4 or 2 from the SCAR-H.
-- **Cheaper armor piercing rounds for rifles.** They cost about a quarter less material, so a hard raid pays off even after you have shot everybody in it.
+- **Hard raids pay for their ammunition.** Armor piercing rounds for rifles cost about a quarter less material, and on Brutal and Nightmare guards in plates now and then drop a small tin of pure material. After the ammunition you go home with more from every harder difficulty than from the one below it.
 - **Anti-aliasing Off is really off** in a headset from the start of the game. Until now it kept 2x until you changed it once.
 
 **For the sharpest picture in a headset:** set the render scale on the RETUBED Graphics page to exactly 2.0x and anti-aliasing to Off. The picture is made smaller on its way to the headset, and only a whole number keeps every point sharp. In my measurements that had about 30 % more detail in the distance than 1.4x with 8x anti-aliasing, and took the graphics card less time. If 2.0x is too much for your card, 1.0x with 8x is better than anything in between.
