@@ -46,6 +46,17 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - **Sharp Scopes.** A much sharper picture in every scope. The mark in holographic and reflex sights is one clear color, without white or grain in it. With such a sight in your hand, B changes the mark and A the brightness.
 - **Smooth Raids.** The same game with less work for the processor.
 
+## Coming in the next version
+
+These are done and tested, but not in the download yet:
+
+- **Ammo Pouch and Coin Box have new buttons.** On your rig, press and let go of the trigger to open or close them. The open pouch floats in front of you with all that is in it and how many of each. Hold the trigger and press grip to take the pouch itself. A grip alone still takes a stack.
+- **Best or worst ammo first.** An open Ammo Pouch has a switch for which rounds a grip takes: the best ones, armor piercing before the rest, or the worst. Of those it takes the fullest stack.
+- **Rounds in the pouch come together by themselves,** each kind in stacks as full as they get.
+- **Different kinds of rounds no longer share a stack,** not even in the same caliber, so armor piercing and ordinary ones stay apart in your hand, bag and pouch.
+- **Ammo always lies the same way** in bags, pouches and the pockets of your rig, flat side to you, however you held it.
+- **RecyclR fix.** A big dark frame no longer lies across the screen.
+
 ## Your save
 
 - **Prestige starts your progress over.** That is what it is for, and it only happens when you confirm it. Before that it copies the whole save slot to a backup folder beside the saves.
