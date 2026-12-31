@@ -21,7 +21,7 @@ This is done and tested, but not in the download yet:
 - **HHS II, a holographic sight with a 3x magnifier behind it.** Look through the magnifier and the target and the lit ring are three times as large. There is no button for it: push the magnifier aside with your hand, and push it back when you need it. It clicks into place at both ends, and swinging the gun never moves it. It costs more to unlock and to make than the plain holographic sight and is harder to find, from Hard on.
 - **More coins on harder raids:** 20 % more money in coins on Hard, 40 % on Brutal and 60 % on Nightmare than on Normal.
 - **Lists roll a little faster with the stick,** in the VendO, in the spawner and on every other screen.
-- **Ammo Pouch.** A handful goes in whole as long as there is room anywhere in the pouch. Rounds can be dropped on the open pouch that floats over your rig too, and one by one with A. The open pouch always shows all its places, and says how many are taken.
+- **Ammo Pouch.** A handful goes in whole as long as there is room anywhere in the pouch. Rounds can be dropped on the open pouch that floats over your rig too, and one by one with A. The open pouch always shows all its places.
 - **Loadouts cost more from level 16 on,** the two small ones twice as much.
 
 ## Raids and enemies
