@@ -46,6 +46,21 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 - **Sharp Scopes.** A much sharper picture in every scope. The mark in holographic and reflex sights is one clear color, without white or grain in it. With such a sight in your hand, B changes the mark and A the brightness.
 - **Smooth Raids.** The same game with less work for the processor.
 
+## Coming in the next version
+
+These are done and tested, but not in the download yet:
+
+- **AK rifles.** Each one has a recoil of its own now. The AKMS is the calmest, then the AK-74 and AKS-74, then the AKM, and the short AKS-74U kicks the most. The M4A1 with the best foregrip still beats them all.
+- **AK rifles come sooner.** AKS-74U at level 18, AK-74 and AKS-74 at 19, AKM at 20 and AKMS at 21. The M4A1 stays at 23.
+- **Armor piercing rounds for the AKs** (5.45x39 and 7.62x39) cost a fifth less to unlock in the chip shop.
+- **Materials straight from your inventory.** In the Hub's RecyclR one press puts in 500, 1,000 or as many tins as fit, for each material. The UpgradR has one button that fills up all three. Nothing over the limit is taken, so nothing is lost.
+- **More automatic guns.** On Hard, Brutal and Nightmare some enemies carry submachine guns or automatic rifles in place of shotguns and bolt action rifles, and on the last two they fire slightly longer bursts.
+- **Armored guards from the start.** Brutal has a few in levels 1 and 2 who shoot on sight, Nightmare some more.
+- **Tins of material** are only carried by the guards who are there from the start. Those who come with the alarm have none, and each of the others carries more on average.
+- **Loot varies more.** On harder raids the valuable loot of a level is anywhere from about 70 to 130 % of the usual amount, the same as before on average.
+- **Coin Box.** It unlocks by itself at level 8, and now and then one lies in a raid.
+- **Harder difficulties lock again** if you have not survived Stilts on the one before. Hard still opens at level 8 too.
+
 ## Your save
 
 - **Prestige starts your progress over.** That is what it is for, and it only happens when you confirm it. Before that it copies the whole save slot to a backup folder beside the saves.
