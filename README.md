@@ -18,6 +18,7 @@ Tested on one PC: Quest 3 over Virtual Desktop, Radeon RX 6800 XT, Ryzen 7 5700X
 
 This is done and tested, but not in the download yet:
 
+- **Real Arms.** Real hands and whole arms up to the shoulder instead of the fingers the game draws. Five looks: natural, rough, slim, and slim in a grey or black hoodie with thin gloves, or keep the game's own hands. The elbow follows your head and hands, the length of your arms is measured as you play, and the health bar lies on the skin or on the cuff. Every grip stays as it is in the game.
 - **HHS II, a holographic sight with a 3x magnifier behind it.** Look through the magnifier and the target and the lit ring are three times as large. There is no button for it: push the magnifier aside with your hand, and push it back when you need it. It clicks into place at both ends, and swinging the gun never moves it. It costs more to unlock and to make than the plain holographic sight and is harder to find, from Hard on.
 - **More coins on harder raids:** 20 % more money in coins on Hard, 40 % on Brutal and 60 % on Nightmare than on Normal.
 - **Lists roll a little faster with the stick,** in the VendO, in the spawner and on every other screen.
