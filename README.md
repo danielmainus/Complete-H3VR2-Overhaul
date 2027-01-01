@@ -24,6 +24,10 @@ This is done and tested, but not in the download yet:
 - **Ammo Pouch.** A handful goes in whole as long as there is room anywhere in the pouch. Rounds can be dropped on the open pouch that floats over your rig too, and one by one with A. The open pouch always shows all its places.
 - **Loadouts cost more from level 16 on,** the two small ones twice as much.
 - **Recoil without a good foregrip goes to the sides too,** another way with every burst, and climbs about a third less than before. The better the foregrip, the less it wanders. With the RK-1 nothing changes.
+- **Backpacks and pouches unlock by player level** and are on no chip any more: the Ammo Pouch at level 2, the small backpacks early, the largest one at level 25.
+- **The Mosin no longer kills with one ordinary round on Brutal and Nightmare.** Two or three hits in the head, or one with the armor piercing round. Nothing changes on Normal and Hard.
+- **No more "Killed by: Yourself" by accident.** Your own bullet that bounces back does not hurt you, a dropped magazine sets nothing off, and a blast you caused does not kill you. Your own grenade still does.
+- **Ammo in the round slots of a belt or rig lies straight,** flat and with the tips ahead of you.
 - **Less shimmer.** In a headset about half as many small points blink in halls and on guns when you move your head. One switch on the Better Graphics page turns it off.
 
 ## Raids and enemies
