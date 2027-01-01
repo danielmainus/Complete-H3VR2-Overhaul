@@ -23,6 +23,7 @@ This is done and tested, but not in the download yet:
 - **Lists roll a little faster with the stick,** in the VendO, in the spawner and on every other screen.
 - **Ammo Pouch.** A handful goes in whole as long as there is room anywhere in the pouch. Rounds can be dropped on the open pouch that floats over your rig too, and one by one with A. The open pouch always shows all its places.
 - **Loadouts cost more from level 16 on,** the two small ones twice as much.
+- **Less shimmer.** In a headset about half as many small points blink in halls and on guns when you move your head. One switch on the Better Graphics page turns it off.
 
 ## Raids and enemies
 
