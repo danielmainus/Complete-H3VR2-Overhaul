@@ -25,7 +25,7 @@ This is done and tested, but not in the download yet:
 - **Ammo Pouch.** A handful goes in whole as long as there is room anywhere in the pouch. Rounds can be dropped on the open pouch that floats over your rig too, and one by one with A. The open pouch always shows all its places.
 - **A prestige locks the things of other mods again too,** such as the RK-1 and the drums. They stayed unlocked before.
 - **Loadouts cost more from level 16 on,** the two small ones twice as much.
-- **Recoil without a good foregrip goes to the sides too,** another way with every burst, and climbs about a third less than before. The better the foregrip, the less it wanders. With the RK-1 nothing changes.
+- **Recoil without a good foregrip goes a little to the sides too,** another way with every burst, and climbs about a quarter less than before. The better the foregrip, the less it wanders. With the RK-1 nothing changes.
 - **Backpacks and pouches unlock by player level** and are on no chip any more: the Ammo Pouch at level 2, the small backpacks early, the largest one at level 25.
 - **The chip shop goes step by step.** Grips, sights, scopes, lasers, suppressors and belts stand in a row from the worst to the best. What you bought comes off the price of every better one, and a better one brings the worse ones along. Armor piercing ammo you bought takes half of its price off the other calibers, up to 80 % in all. Chips found in raids unlock things but make nothing cheaper.
 - **Sniper rifles need armor piercing rounds on Brutal and Nightmare.** Only with them one hit in the head kills there. Nothing changes on Normal and Hard. The M24A1 comes at level 19 and the M24A2 at 25, around the M4A1.
