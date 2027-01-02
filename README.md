@@ -87,4 +87,4 @@ They do not connect to the internet.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The models and textures were made from scratch for this mod. The names of real makers belong to them, and none of them has anything to do with this mod.
+Free to play. Please do not reupload it, publish changed versions or use its parts elsewhere without asking, see [LICENSE](LICENSE). Versions up to 1.4.3 were released under the MIT License. The models and textures were made from scratch for this mod. The names of real makers belong to them, and none of them has anything to do with this mod.
